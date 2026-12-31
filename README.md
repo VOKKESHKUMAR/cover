@@ -81,7 +81,7 @@ Publish the website in the LocalHost.
 
         <p>Learn HTML and CSS</p>
 
-        <h3>Author: Priya</h3>
+        <h3>Author: A.VOKKESH KUMAR</h3>
     </div>
 
 </body>
